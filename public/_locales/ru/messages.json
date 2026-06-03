@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "Simple Eye Dropper"
+  },
+  "appShortName": {
+    "message": "Eye Dropper"
+  },
+  "appDescription": {
+    "message": "Захватывайте цвета на экране с помощью пипетки браузера. Сохраняйте и копируйте HEX-коды — для дизайнеров и разработчиков."
+  }
+}

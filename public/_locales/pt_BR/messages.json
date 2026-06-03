@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "Simple Eye Dropper"
+  },
+  "appShortName": {
+    "message": "Eye Dropper"
+  },
+  "appDescription": {
+    "message": "Capture cores na tela com o conta-gotas do navegador. Salve e copie códigos hex — para designers e desenvolvedores."
+  }
+}

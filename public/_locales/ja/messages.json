@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "Simple Eye Dropper"
+  },
+  "appShortName": {
+    "message": "Eye Dropper"
+  },
+  "appDescription": {
+    "message": "ブラウザのスポイトで画面の色をキャプチャ。HEXコードを保存してコピー — デザイナーと開発者のために。"
+  }
+}

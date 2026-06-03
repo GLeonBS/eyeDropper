@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "Simple Eye Dropper"
+  },
+  "appShortName": {
+    "message": "Eye Dropper"
+  },
+  "appDescription": {
+    "message": "Capture colors on screen with the browser's eye dropper. Save and copy hex codes — for designers and developers."
+  }
+}
