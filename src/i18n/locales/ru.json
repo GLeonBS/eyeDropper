@@ -41,5 +41,6 @@
   "cssVars": "CSS Vars",
   "copyExport": "Копировать",
   "exportCopied": "Скопировано!",
-  "close": "Закрыть"
+  "close": "Закрыть",
+  "getChromeExtension": "Установить расширение Chrome"
 }

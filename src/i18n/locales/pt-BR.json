@@ -41,5 +41,6 @@
   "cssVars": "CSS Vars",
   "copyExport": "Copiar",
   "exportCopied": "Copiado!",
-  "close": "Fechar"
+  "close": "Fechar",
+  "getChromeExtension": "Instalar extensão do Chrome"
 }

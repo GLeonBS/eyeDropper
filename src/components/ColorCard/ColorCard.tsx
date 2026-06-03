@@ -109,13 +109,13 @@ export const ColorCard: FC<IProps> = ({
       </div>
 
       {/* Seletor de formato */}
-      <div className="flex border border-white/20 rounded overflow-hidden text-[11px]">
+      <div className={`flex border border-white/20 rounded overflow-hidden ${compact ? "text-[10px]" : "text-[11px]"}`}>
         {(["hex", "rgb", "rgba", "hsl"] as ColorFormat[]).map((f) => (
           <button
             key={f}
             type="button"
             onClick={() => setFormat(f)}
-            className={`px-2 py-0.5 uppercase font-medium transition-colors ${
+            className={`${compact ? "px-1.5" : "px-2"} py-0.5 uppercase font-medium transition-colors ${
               format === f
                 ? "bg-white/30 text-white"
                 : "text-white/50 hover:text-white hover:bg-white/10"

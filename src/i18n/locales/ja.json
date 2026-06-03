@@ -41,5 +41,6 @@
   "cssVars": "CSS変数",
   "copyExport": "コピー",
   "exportCopied": "コピーしました!",
-  "close": "閉じる"
+  "close": "閉じる",
+  "getChromeExtension": "Chrome拡張機能をインストール"
 }
